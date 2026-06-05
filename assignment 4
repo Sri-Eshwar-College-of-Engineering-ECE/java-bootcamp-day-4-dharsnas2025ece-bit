@@ -1,0 +1,134 @@
+// student class
+class Student{
+	String name;
+	int rollno;
+	void display() {
+		System.out.println("Name:"+name);
+		System.out.println("Rollno:"+rollno);
+	}
+	public static void main(String[] args) {
+		Student stu1 = new Student();
+		stu1.name="Prithika";
+		stu1.rollno = 43;
+		
+		Student stu2 = new Student();
+		stu2.name="Indhu";
+		stu2.rollno=38;
+		stu1.display();
+		stu2.display();
+	}
+}
+
+
+//employee class
+class employee{
+	String name;
+	static int count=0;
+
+    employee(){
+    	count++;
+
+    }
+    public static void main(String[] args) {
+    	employee e1= new employee();
+    	e1.name="Kalai";
+    	
+    	employee e2= new employee();
+    	e2.name="mathi";
+    	
+    	employee e3= new employee();
+    	e3.name="swathi";
+    	
+    	System.out.println("total employee:" +count);
+    }
+
+}
+
+//car class
+class car{
+	String brand;
+	int price;
+	static String company = "ABC Motors";
+	 void display () {
+		 System.out.println("Brand:"+brand);
+		 System.out.println("Price:"+price);
+		 System.out.println("Company:"+company);
+	 }
+	 public static void main(String[] args) {
+		 car c1= new car();
+		 c1.brand="KIA";
+		 c1.price=1900000;
+		 
+		 car c2= new car();
+		 c2.brand="TOYATA";
+		 c2.price=2900000;
+		 
+		 car c3= new car();
+		 c3.brand="BMW";
+		 c3.price=7900000;
+		 
+		 c1.display();
+		 c2.display();
+		 c3.display();
+		 
+	 }
+	
+}
+
+//bank account class
+class bankaccount{
+	int accnumber;
+	float balance;
+	static int avabalance;
+	
+	void display() {
+		System.out.println("Accnumber:"+accnumber);
+		System.out.println("Balance:"+balance);
+		System.out.println("Avabalance:"+avabalance);
+	}
+	public static void main(String[] args) {
+		bankaccount b1= new bankaccount();
+		b1.accnumber=1001;
+		b1.balance=5678;
+		
+		bankaccount b2= new bankaccount();
+		b2.accnumber=1031;
+		b2.balance=5790;
+		b1.display();
+		b2.display();
+	}
+}
+
+//product class
+class product{
+	String proname;
+	int proid;
+	static int prototal;
+	
+	product(){
+		prototal++;
+	}
+	void display() {
+		System.out.println("product name:"+proname);
+		System.out.println("product id:"+proid);
+	}
+	public static void main(String[] args) {
+		product p1=new product();
+		p1.proid=206;
+		p1.proname ="Bottle";
+		
+		product p2=new product();
+		p2.proid=167;
+		p2.proname ="kettle";
+		
+		product p3=new product();
+		p3.proid=68;
+		p3.proname ="ballon";
+		
+		p1.display();
+		p2.display();
+		p3.display();
+		
+		System.out.println("product total :"+prototal);
+	}
+}
